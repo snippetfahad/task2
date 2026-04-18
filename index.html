@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Task 2 Project</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>My Web Application</h1>
+
+</header>
+
+<nav>
+
+    <a href="#">Home</a>
+    <a href="#">Contact</a>
+    <a href="#">Gallery</a>
+
+</nav>
+
+<main>
+
+<!-- CONTACT FORM -->
+
+<section>
+
+<h2>Contact Form</h2>
+
+<form id="contactForm">
+
+<label>Name:</label>
+<input type="text" id="name">
+
+<label>Email:</label>
+<input type="text" id="email">
+
+<button type="submit">
+Submit
+</button>
+
+</form>
+
+<p id="message"></p>
+
+</section>
+
+<!-- TO DO LIST -->
+
+<section>
+
+<h2>To-Do List</h2>
+
+<input type="text" id="taskInput">
+
+<button onclick="addTask()">
+Add Task
+</button>
+
+<ul id="taskList"></ul>
+
+</section>
+
+</main>
+
+<!-- Connect JavaScript -->
+
+<script src="script.js"></script>
+</body>
+</html>
